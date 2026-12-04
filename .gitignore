@@ -1,0 +1,13 @@
+# 公开展示资料白名单
+*
+!.gitignore
+!README.md
+!docs/
+!docs/features.md
+!docs/gallery.md
+!assets/
+!assets/screenshots/
+!assets/screenshots/login-desktop.png
+!assets/screenshots/login-mobile.png
+!assets/screenshots/knowledge-graph.png
+!assets/screenshots/local-qa.jpg
